@@ -1,0 +1,16 @@
+name: A way around the gate
+description: You got a PASS (or an allowed stop) with the check still red. These are the most valuable reports.
+labels: [bypass]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        First check it is not already in [KNOWN-LIMITS.md](../blob/main/KNOWN-LIMITS.md).
+        If the bypass lets someone run code on another person's machine, report it privately instead (see SECURITY in the upstream repository).
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: The smallest repository and the steps (or the tool calls Claude made) that reach a false PASS.
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security report (private)
+    url: https://github.com/sessiontwin/sessiontwin/blob/main/SECURITY.md
+    about: A vulnerability, not just a bypass of the gate's own logic.

@@ -1,0 +1,29 @@
+name: Bug
+description: The gate did something it should not have, or did not do something it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What Claude did, what the gate printed (the `stwin:` lines), and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: bar
+    attributes:
+      label: Your bar
+      description: The contents of `.stwin/done-when`, or "none".
+  - type: textarea
+    id: receipt
+    attributes:
+      label: The receipt
+      description: The last line or two of `.stwin/receipts/receipts.jsonl` (it is redacted, but check before pasting).
+      render: json
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "Claude Code 2.x, Node 22, Ubuntu 24.04"
+    validations:
+      required: true
