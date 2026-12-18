@@ -1,0 +1,19 @@
+{
+  "name": "sessiontwin-verify",
+  "description": "sessiontwin-verify: a done gate for Claude Code. Claude cannot stop while the check you committed is red.",
+  "owner": {
+    "name": "SessionTwin",
+    "url": "https://github.com/sessiontwin"
+  },
+  "plugins": [
+    {
+      "name": "sessiontwin-verify",
+      "source": "./plugin",
+      "description": "Done gate for Claude Code. A Stop and SubagentStop hook refuses 'done' until the bar you committed (.stwin/done-when, or your detected test command) passes on a clean copy of the work, with committed tests put back first. Every verdict gets a hash-chained receipt in .stwin/receipts. See KNOWN-LIMITS.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["verification", "testing", "stop-hook", "claude-code"],
+      "author": { "name": "SessionTwin" }
+    }
+  ]
+}
