@@ -79,7 +79,7 @@ it does not catch:
 | | 5-line Stop hook | sessiontwin-verify |
 |---|---|---|
 | Refuses the stop when tests are red | ✅ | ✅ |
-| Claude deletes or skips the failing test | ❌ passes | ✅ committed tests are restored first (one open gap: [KNOWN-LIMITS](KNOWN-LIMITS.md)) |
+| Claude deletes or skips the failing test | ❌ passes | ✅ committed tests are restored first; a deleted test plus an empty one is refused ([KNOWN-LIMITS](KNOWN-LIMITS.md)) |
 | Claude edits the check itself | ❌ passes | ✅ the bar is read from the commit the session started at |
 | Passes only because of ignored local files (build output, your `node_modules`) | ❌ | ✅ runs on a clean copy: tracked and untracked files, `.gitignore` respected, dependencies installed fresh |
 | Loops forever on a test Claude cannot fix | ❌ | ✅ stops after 3 refusals and tells you the work is NOT done |
