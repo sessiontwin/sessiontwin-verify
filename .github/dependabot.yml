@@ -1,0 +1,11 @@
+# Dependabot version updates. The plugin has no npm dependencies, so only the
+# GitHub Actions the CI uses are tracked.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
