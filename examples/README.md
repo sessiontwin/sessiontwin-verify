@@ -21,4 +21,6 @@ stop runs the check again, and the receipt says PASS:
 tail -n 1 .stwin/receipts/receipts.jsonl
 ```
 
-`examples/python` is the same with `pytest` (it needs `pytest` installed).
+`examples/python` is the same with `pytest` (it needs `pytest` installed), and
+`examples/go` with `go test ./...` (fix `Add` in `calc.go`; the failing test is
+`TestAdd`).

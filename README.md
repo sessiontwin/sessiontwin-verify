@@ -64,11 +64,13 @@ Any bar the verifier accepts, for example:
 | Node | `npm test`, `node --test`, `npx vitest run`, `npx jest` |
 | Python | `pytest`, `python3 -m unittest discover` |
 | Go | `go test ./...` |
-| Rust | `cargo test` |
 | Several | `npm test && node scripts/check.js` |
 
 With no `.stwin/done-when`, it uses the test command your committed config
-declares (`package.json`, `pytest.ini` / `pyproject.toml`, `go.mod`, `Cargo.toml`).
+declares (`package.json`, `pytest.ini` / `pyproject.toml`, `go.mod`).
+Rust is not supported yet: nothing reads `cargo test`'s report, so a Rust
+repository is not checked rather than blocked
+([KNOWN-LIMITS](KNOWN-LIMITS.md)).
 The exact accepted forms are in [plugin/README.md](plugin/README.md#set-the-bar).
 
 ## Why not just a Stop hook that runs `npm test`?
